@@ -2,8 +2,12 @@
   "name": "println",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/index.js",
   "scripts": {
+    "watch": "pnpm '/watch:*/'",
+    "watch:build": "tsc --watch",
+    "watch:run": "node --watch .",
+    "dev": "node .",
     "build": "tsc"
   },
   "keywords": [],
